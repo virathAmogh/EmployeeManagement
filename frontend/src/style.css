@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f3f6fb; color: #1f2937; }
+button { border: 0; border-radius: 6px; padding: 11px 16px; background: #2457c5; color: white; cursor: pointer; font-weight: 600; }
+button:disabled { opacity: .6; cursor: wait; }
+input { width: 100%; padding: 11px 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 14px; }
+input:focus { outline: 2px solid #bfd0ff; border-color: #2457c5; }
+.auth-wrap { min-height: 100vh; display: grid; place-items: center; padding: 20px; }
+.auth-card { width: min(420px, 100%); padding: 30px; background: white; border-radius: 12px; box-shadow: 0 8px 28px #1e293b14; display: grid; gap: 14px; }
+h1 { margin: 0 0 6px; font-size: 25px; } h2 { margin: 0 0 18px; font-size: 19px; }
+.auth-card p { margin: 0; } .muted { color: #64748b; font-size: 14px; }
+a { color: #2457c5; cursor: pointer; font-weight: 600; }
+.container { max-width: 1400px; margin: auto; padding: 28px 22px; }
+.topbar, .table-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.topbar { margin-bottom: 22px; } .topbar p { margin: 0; }
+.panel { background: white; padding: 22px; border-radius: 10px; box-shadow: 0 3px 16px #1e293b0b; margin-bottom: 22px; }
+.employee-form { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.date-field { color: #64748b; font-size: 12px; display: grid; gap: 5px; }
+.actions { display: flex; gap: 8px; align-items: end; }
+.secondary { background: #64748b; } .danger { background: #c0392b; } .small { padding: 7px 9px; font-size: 12px; }
+.message { padding: 10px 13px; background: #e8f0ff; color: #214a9b; border-radius: 6px; margin: 0 0 16px; }
+.table-heading { margin-bottom: 12px; } .table-heading h2 { margin: 0; } .table-heading span { color: #64748b; font-size: 13px; }
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 900px; font-size: 13px; }
+th, td { text-align: left; padding: 12px 10px; border-bottom: 1px solid #e5eaf1; }
+th { background: #f8fafc; color: #475569; }
+.empty { text-align: center; color: #64748b; padding: 28px; }
+@media (max-width: 850px) { .employee-form { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .employee-form { grid-template-columns: 1fr; } .topbar { align-items: flex-start; } .panel { padding: 16px; } }
